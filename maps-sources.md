@@ -1,7 +1,7 @@
 **Afghanistan**: OSM extract for ADM0 through ADM2 (28-10-2026)
 **Aland Islands**: OSM extract for ADM0 (28-10-2026). Missing ADM1
 **Albania**: OSM extract for ADM0 through ADM3 (28-10-2026). Missing ADM4
-**Algeria**: OSM extract for ADM0 and ADM1 (06-12-2026). Missing ADM2 and ADM3
+**Algeria**: OSM extract for ADM0 through ADM3 (06-12-2026)
 **American Samoa**: https://www.geoboundaries.org/countryDownloads.html for ADM0 and ADM1 (11-11-2026)
 **Andorra**: OSM extract for ADM0 and ADM1 (25-10-2026)
 **Angola**: https://www.geoboundaries.org/countryDownloads.html for ADM0 through ADM3 (08-11-2026)
@@ -49,12 +49,18 @@
 **Curacao**: OSM extract for ADM0 (05-12-2026). Missing ADM1 and ADM2
 **Cyprus**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2
 **Democratic Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 through ADM4
-**Denmark**: OSM extract for ADM0 and ADM1 (06-12-2026). Missing ADM2
-**Djibouti**: OSM extract for ADM0 and ADM1 (06-12-2026). Missing ADM2
+**Denmark**: OSM extract for ADM0 through ADM2 (06-12-2026)
+**Djibouti**: OSM extract for ADM0 through ADM1 (06-12-2026). Missing ADM2
 **Dominica**: OSM extract for ADM0 and ADM1 (06-12-2026). Missing ADM2
-**Dominic Republic**: OSM extract for ADM0 and ADM1 (06-12-2026). Missing ADM2
+**Dominic Republic**: OSM extract for ADM0 through ADM2 (06-12-2026)
+**Ecuador**: OSM extract for ADM0 through ADM3 (09-12-2026)
+**Egypt**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
+**Eritrea**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2
+**Estonia**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
+**Ethiopia**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 through ADM4
 **Germany**: OSM extract for ADM0 through ADM4 (06-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
+**Spain**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 through ADM4
 **Switzerland**: OSM extract for ADM0 through ADM3 (23-11-2026)
 **United Arab Emirates**: https://data.humdata.org/dataset/cod-em-are for ADM0 and ADM1 (06-11-2026). Missing ADM2 and ADM3
