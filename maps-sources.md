@@ -14,7 +14,7 @@
 **Ascension**: OSM extract for ADM0 (06-11-2026)
 **Australia**: OSM extract for ADM0 through ADM2 (28-10-2026)
 **Austria**: OSM extract for ADM0 through ADM3 (28-10-2026)
-**Azerbaijan**: https://data.humdata.org/dataset/whosonfirst-data-admin-aze for ADM0 and ADM1 (13-11-2026). Missing ADM2 and ADM3
+**Azerbaijan**: OSM extract for ADM0 and ADM1 (09-12-2026). Missing ADM2 and ADM3
 **Bahamas**: OSM extract for ADM0 and ADM1 (20-11-2026). Missing ADM2
 **Bahrain**: OSM extract for ADM0 and ADM1 (28-10-2026)
 **Bangladesh**: https://www.geoboundaries.org/countryDownloads.html for ADM0 through ADM4 (15-11-2026)
@@ -56,7 +56,7 @@
 **Ecuador**: OSM extract for ADM0 through ADM3 (09-12-2026)
 **Egypt**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
 **Eritrea**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2
-**Estonia**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
+**Estonia**: OSM extract for ADM0 through ADM3 (09-12-2026)
 **Ethiopia**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 through ADM4
 **Germany**: OSM extract for ADM0 through ADM4 (06-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
