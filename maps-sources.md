@@ -57,10 +57,10 @@
 **Egypt**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
 **Eritrea**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2
 **Estonia**: OSM extract for ADM0 through ADM3 (09-12-2026)
-**Ethiopia**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 through ADM4
+**Ethiopia**: OSM extract for ADM0 through ADM2 (09-12-2026). Missing ADM3 and ADM4
 **Germany**: OSM extract for ADM0 through ADM4 (06-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
-**Spain**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 through ADM4
+**Spain**: OSM extract for ADM0 through ADM2 and ADM4 (09-12-2026). Missing ADM3
 **Switzerland**: OSM extract for ADM0 through ADM3 (23-11-2026)
 **United Arab Emirates**: https://data.humdata.org/dataset/cod-em-are for ADM0 and ADM1 (06-11-2026). Missing ADM2 and ADM3
