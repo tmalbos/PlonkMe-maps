@@ -58,6 +58,12 @@
 **Eritrea**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2
 **Estonia**: OSM extract for ADM0 through ADM3 (09-12-2026)
 **Ethiopia**: OSM extract for ADM0 through ADM2 (09-12-2026). Missing ADM3 and ADM4
+**Falkland Islands**: OSM extract for ADM0 (12-12-2026). Missing ADM1
+**Faroe Islands**: OSM extract for ADM0 through ADM3 (12-12-2026)
+**Federated States of Micronesia**: OSM extract for ADM0 through ADM2 (12-12-2026)
+**Fiji**: OSM extract for ADM0 through ADM2 (12-12-2026). Missing ADM3 and ADM4
+**Finland**: OSM extract for ADM0 through ADM3 (12-12-2026)
+**France**: OSM extract for ADM0 through ADM2 and ADM5 (12-12-2026). Missing ADM3 through ADM4
 **Germany**: OSM extract for ADM0 through ADM4 (06-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
