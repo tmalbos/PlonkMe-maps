@@ -55,6 +55,7 @@
 **Dominic Republic**: OSM extract for ADM0 through ADM2 (06-12-2026)
 **Ecuador**: OSM extract for ADM0 through ADM3 (09-12-2026)
 **Egypt**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2 and ADM3
+**Equatorial Guinea**: OSM extract for ADM0 through ADM2 (15-12-2026)
 **Eritrea**: OSM extract for ADM0 to ADM1 (09-12-2026). Missing ADM2
 **Estonia**: OSM extract for ADM0 through ADM3 (09-12-2026)
 **Ethiopia**: OSM extract for ADM0 through ADM2 (09-12-2026). Missing ADM3 and ADM4
@@ -64,9 +65,26 @@
 **Fiji**: OSM extract for ADM0 through ADM2 (12-12-2026). Missing ADM3 and ADM4
 **Finland**: OSM extract for ADM0 through ADM3 (12-12-2026)
 **France**: OSM extract for ADM0 through ADM2 and ADM5 (12-12-2026). Missing ADM3 through ADM4
+**French Guiana**: OSM extract for ADM0 through ADM2 (15-12-2026)
+**Gabon**: OSM extract for ADM0 through ADM2 (15-12-2026). Missing ADM3
+**Gambia**: OSM extract for ADM0 through ADM3 (15-12-2026)
 **Germany**: OSM extract for ADM0 through ADM4 (06-12-2026)
+**Georgia**: OSM extract for ADM0 through ADM2 (15-12-2026). Missing ADM3 and ADM4
+**Ghana**: OSM extract for ADM0 through ADM2 (15-12-2026)
+**Gibraltar**: OSM extract for ADM0 (15-12-2026)
+**Greece**: OSM extract for ADM0 through ADM5 (15-12-2026). Missing OSM polygons at ADM5 were filled using [ELSTAT's 2021 municipal-unit boundaries](https://www.statistics.gr/el/digital-cartographical-data)
+**Greenland**: OSM extract for ADM0 and ADM1 (15-12-2026)
+**Grenada**: OSM extract for ADM0 and ADM1 (15-12-2026)
+**Guadeloupe**: OSM extract for ADM0 through ADM3 (15-12-2026)
+**Guam**: OSM extract for ADM0 and ADM1 (15-12-2026)
+**Guatemala**: OSM extract for ADM0 through ADM2 (15-12-2026). Missing OSM polygons at ADM2 were filled using [Guatemala Ministry of Finance municipal TopoJSON](https://raw.githubusercontent.com/minfin-bi/Mapas-TopoJSON-Guatemala/main/munis.json)
+**Guernsey**: OSM extract for ADM0 and ADM1 (15-12-2026)
+**Guinea**: OSM extract for ADM0 through ADM2 (15-12-2026). Missing ADM3 through ADM5
+**Guinea-Bissau**: OSM extract for ADM0 through ADM2 (15-12-2026)
+**Guyana**: OSM extract for ADM0 through ADM2 (15-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
+**South Georgia and South Sandwich Islands**: OSM extract for ADM0 (15-12-2026). Missing ADM1
 **Spain**: OSM extract for ADM0 through ADM2 and ADM4 (09-12-2026). Missing ADM3
 **Switzerland**: OSM extract for ADM0 through ADM3 (23-11-2026)
 **United Arab Emirates**: https://data.humdata.org/dataset/cod-em-are for ADM0 and ADM1 (06-11-2026). Missing ADM2 and ADM3
