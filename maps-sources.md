@@ -83,6 +83,7 @@
 **Guinea-Bissau**: OSM extract for ADM0 through ADM2 (15-12-2026)
 **Guyana**: OSM extract for ADM0 through ADM2 (15-12-2026)
 **Heard Island and McDonald Islands**: OSM extract for ADM0 (25-12-2026)
+**Honduras**: OSM extract for ADM0 through ADM2 (25-12-2026). Missing ADM3
 **Hong Kong**: OSM extract for ADM0 and ADM1 (24-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
