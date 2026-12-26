@@ -45,6 +45,7 @@
 **Colombia**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3
 **Cook Islands**: OSM extract for ADM0 and ADM1 (28-10-2026)
 **Costa Rica**: OSM extract for ADM0 through ADM3 (23-11-2026)
+**Croatia**: OSM extract for ADM0 through ADM2 and ADM4 (25-12-2026). Missing ADM3
 **Cuba**: OSM extract for ADM0 through ADM2 (23-11-2026)
 **Curacao**: OSM extract for ADM0 (05-12-2026). Missing ADM1 and ADM2
 **Cyprus**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2
