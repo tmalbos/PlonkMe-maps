@@ -89,6 +89,7 @@
 **Hong Kong**: OSM extract for ADM0 and ADM1 (24-12-2026)
 **Hungary**: OSM extract for ADM0 through ADM3 (26-12-2026)
 **Indonesia**: OSM extract for ADM0 through ADM2 (27-12-2026). Missing ADM3 and ADM4
+**Ireland**: OSM extract for ADM0 through ADM4 (29-12-2026)
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
 **South Georgia and South Sandwich Islands**: OSM extract for ADM0 (15-12-2026). Missing ADM1
