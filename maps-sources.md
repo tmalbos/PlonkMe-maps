@@ -90,6 +90,7 @@
 **Hungary**: OSM extract for ADM0 through ADM3 (26-12-2026)
 **India**: OSM extract for ADM0 and ADM1 (29-12-2026). Missing ADM2 through ADM5
 **Indonesia**: OSM extract for ADM0 through ADM2 (27-12-2026). Missing ADM3 and ADM4
+**Iran**: OSM extract for ADM0 through ADM2 (29-12-2026)
 **Iraq**: OSM extract for ADM0 through ADM2 (29-12-2026). Missing ADM3
 **Ireland**: OSM extract for ADM0 through ADM4 (29-12-2026)
 **Isle of Man**: OSM extract for ADM0 through ADM2 (29-12-2026)
