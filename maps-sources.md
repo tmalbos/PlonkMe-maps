@@ -30,6 +30,7 @@
 **Botswana**: OSM extract for ADM0 and ADM1 (20-11-2026). Missing ADM2 and ADM3
 **Bouvet Island**: OSM extract for ADM0 (28-10-2026)
 **Brazil**: OSM extract for ADM0 through ADM2 (17-11-2026). Missing ADM3
+**British Indian Ocean Territory**: OSM extract for ADM0 (30-12-2026). Missing ADM1
 **Brunei**: OSM extract for ADM0 and ADM1 (12-10-2026). Missing ADM2 and ADM3
 **Bulgaria**: OSM extract for ADM0 through ADM3 (17-11-2026). Missing ADM3 polygons filled with https://github.com/yurukov/Bulgaria-geocoding/blob/master/settlements.geojson
 **Burkina Faso**: https://www.geoboundaries.org/countryDownloads.html for ADM0 through ADM3 (17-11-2026)
