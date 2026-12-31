@@ -97,6 +97,7 @@
 **Ireland**: OSM extract for ADM0 through ADM4 (29-12-2026)
 **Isle of Man**: OSM extract for ADM0 through ADM2 (29-12-2026)
 **Israel**: OSM extract for ADM0 through ADM2 (29-12-2026). Missing ADM3 and ADM4
+**Italy**: OSM extract for ADM0 through ADM3 (31-12-2026). Missing ADM4
 **Ivory Coast**: OSM extract for ADM0 through ADM2 (23-11-2026). Missing ADM3 and ADM4
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
 **South Georgia and South Sandwich Islands**: OSM extract for ADM0 (15-12-2026). Missing ADM1
