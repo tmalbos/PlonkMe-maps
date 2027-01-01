@@ -102,6 +102,7 @@
 **Jamaica**: OSM extract for ADM0 and ADM1 (31-12-2026)
 **Jersey**: OSM extract for ADM0 through ADM2 (31-12-2026)
 **Jordan**: OSM extract for ADM0 through ADM3 (31-12-2026)
+**Laos**: OSM extract for ADM0 through ADM2 (01-01-2027)
 **North Korea**: OSM extract for ADM0 through ADM2 (01-01-2027)
 **Republic of the Congo**: OSM extract for ADM0 and ADM1 (23-11-2026). Missing ADM2 and ADM3
 **South Georgia and South Sandwich Islands**: OSM extract for ADM0 (15-12-2026). Missing ADM1
